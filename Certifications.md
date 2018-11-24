@@ -1,0 +1,1 @@
+Mixed bag on whether certs are useful, but it's a fact that if you're going into the DoD sect you'll need a cert (there's a chart for exactly what certs they want). From blogs and reddit, it's noted that even if you don't pay for a cert, the training/studying alone is beneficial, with a lot of free, online resources available.
