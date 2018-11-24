@@ -1,4 +1,4 @@
-Mixed bag on whether certs are useful, but it's a fact that if you're going for DoD jobs you'll need a cert (there's a chart for exactly what certs they want). From blogs and reddit, it's noted that even if you don't pay for a cert, the training/studying alone is beneficial, with a lot of free, online resources available.
+Mixed bag on whether certs are useful, but it's a fact that if you're going for DoD jobs you'll need a cert ([there's a chart for exactly what certs they want](https://iase.disa.mil/iawip/pages/iabaseline.aspx)). From blogs and reddit, it's noted that even if you don't pay for a cert, the training/studying alone is beneficial, with a lot of free, online resources available.
 
 ## [CompTIA](https://certification.comptia.org)
 ### Net+
