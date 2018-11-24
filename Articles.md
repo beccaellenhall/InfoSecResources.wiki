@@ -1,0 +1,1 @@
+* [WannaCry Ransomware Update](https://seniordba.wordpress.com/2018/09/10/wannacry-update/)
